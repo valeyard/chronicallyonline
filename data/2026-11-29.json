@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-29",
+  "scrapedAt": "2026-11-30T16:21:28.296Z",
+  "range": {
+    "start": "2026-11-29T00:00:00.000Z",
+    "end": "2026-11-30T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 1,
+        "total": 3
+      },
+      "tweets": [
+        {
+          "id": "2126986742838284679",
+          "type": "reply",
+          "timestamp": "2026-11-29T10:28:51.000Z",
+          "url": "https://x.com/ZackPolanski/status/2126986742838284679",
+          "textSnippet": ""
+        },
+        {
+          "id": "2127017263039406464",
+          "type": "original",
+          "timestamp": "2026-11-29T12:30:08.000Z",
+          "url": "https://x.com/ZackPolanski/status/2127017263039406464",
+          "textSnippet": "The fact the Labour Government know how incredibly politically toxic this is..\n\nBut are still willing to push through the backlash shows us something very clearly.\n\nWhether it's Keir Starmers Government or Andy Burnham - Labour have utterly sold out."
+        },
+        {
+          "id": "2127017265090412562",
+          "type": "original",
+          "timestamp": "2026-11-29T12:30:08.000Z",
+          "url": "https://x.com/ZackPolanski/status/2127017265090412562",
+          "textSnippet": "It doesn't have to be this way\n\nYou can have a party that doesn't taken money from oil and gas or the arms trade.\n\nYou can have a party that will stand up against vested interests and work for you instead."
+        }
+      ]
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    }
+  }
+}
