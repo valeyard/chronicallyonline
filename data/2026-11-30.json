@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-30",
+  "scrapedAt": "2026-12-01T23:17:38.274Z",
+  "range": {
+    "start": "2026-11-30T00:00:00.000Z",
+    "end": "2026-12-01T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 0,
+        "total": 2
+      },
+      "tweets": [
+        {
+          "id": "2127370805239841050",
+          "type": "original",
+          "timestamp": "2026-11-30T11:54:59.000Z",
+          "url": "https://x.com/DaveDooganSNP/status/2127370805239841050",
+          "textSnippet": " The clock is ticking. Andy Burnham needs to step in with a substantial package of support and overrule his Chancellor before it’s too late."
+        },
+        {
+          "id": "2127374457895338306",
+          "type": "original",
+          "timestamp": "2026-11-30T12:09:30.000Z",
+          "url": "https://x.com/DaveDooganSNP/status/2127374457895338306",
+          "textSnippet": ""
+        }
+      ]
+    }
+  }
+}
