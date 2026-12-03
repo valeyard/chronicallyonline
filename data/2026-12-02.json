@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-02",
+  "scrapedAt": "2026-12-03T04:26:19.774Z",
+  "range": {
+    "start": "2026-12-02T00:00:00.000Z",
+    "end": "2026-12-03T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 0,
+        "total": 2
+      },
+      "tweets": [
+        {
+          "id": "2128136038287593828",
+          "type": "original",
+          "timestamp": "2026-12-02T14:35:45.000Z",
+          "url": "https://x.com/ZackPolanski/status/2128136038287593828",
+          "textSnippet": "I'm in Budget Committee at the London Assembly.\n\nListening to Fire Commissioner talk about increasing risks particularly from the climate crisis & systemic lack of funding.\n\nUtterly unacceptable situation bourne out of political choices. Time for the Labour Government to step in."
+        },
+        {
+          "id": "2128136679538004038",
+          "type": "original",
+          "timestamp": "2026-12-02T14:38:17.000Z",
+          "url": "https://x.com/ZackPolanski/status/2128136679538004038",
+          "textSnippet": "We hear constant questions about demands that we spend on military weapons to reach arbitrary percentages of GDP.\n\nWhen is national conversation going to switch to we've have had years of wildfires and floods that are going to get worse?\n\nUrgent & dire issue of national security."
+        }
+      ]
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    }
+  }
+}
