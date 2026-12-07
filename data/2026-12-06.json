@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-06",
+  "scrapedAt": "2026-12-07T16:28:27.751Z",
+  "range": {
+    "start": "2026-12-06T00:00:00.000Z",
+    "end": "2026-12-07T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 1,
+        "total": 3
+      },
+      "tweets": [
+        {
+          "id": "2129545380199117148",
+          "type": "reply",
+          "timestamp": "2026-12-06T11:55:58.000Z",
+          "url": "https://x.com/ZackPolanski/status/2129545380199117148",
+          "textSnippet": "This comes just weeks after we found out that the government deleted the record of a meeting between Tony Blair and Shabana Mahmood.\n\nAre we starting to see a pattern of cover-ups?"
+        },
+        {
+          "id": "2129546019218026939",
+          "type": "original",
+          "timestamp": "2026-12-06T11:58:30.000Z",
+          "url": "https://x.com/ZackPolanski/status/2129546019218026939",
+          "textSnippet": "The people of Manchester, football fans & voters deserve better than this. \n\nAndy Burnham said he had only one \"significant\" meeting with the club's owners. Now we find out there were 14 meetings."
+        },
+        {
+          "id": "2129546021277433999",
+          "type": "original",
+          "timestamp": "2026-12-06T11:58:31.000Z",
+          "url": "https://x.com/ZackPolanski/status/2129546021277433999",
+          "textSnippet": "This comes just weeks after we found out that the government deleted the record of a meeting between Tony Blair and Shabana Mahmood.\n\nAre we starting to see a pattern of cover-ups?"
+        }
+      ]
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    }
+  }
+}
