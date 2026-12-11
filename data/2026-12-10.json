@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-10",
+  "scrapedAt": "2026-12-11T21:32:44.410Z",
+  "range": {
+    "start": "2026-12-10T00:00:00.000Z",
+    "end": "2026-12-11T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 0,
+        "total": 2
+      },
+      "tweets": [
+        {
+          "id": "2131056453729296461",
+          "type": "original",
+          "timestamp": "2026-12-10T16:00:26.000Z",
+          "url": "https://x.com/ZackPolanski/status/2131056453729296461",
+          "textSnippet": "Met with a group of young disabled people for a roundtable with Inclusion London.\n\nSpoke about a range of issues including many worries about the Milburn Review and young people losing their support.\n\nAnd this afternoon, I'll be asking questions in London's Economy Committee."
+        },
+        {
+          "id": "2131057137325421055",
+          "type": "original",
+          "timestamp": "2026-12-10T16:03:09.000Z",
+          "url": "https://x.com/ZackPolanski/status/2131057137325421055",
+          "textSnippet": "Everyone agreed that young people should be supported to get into employment and given access to training - punitive measures to cut in work benefits cannot be the route when the biggest problem is the lack of jobs in the first place."
+        }
+      ]
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 0,
+        "total": 2
+      },
+      "tweets": [
+        {
+          "id": "2131008121141391510",
+          "type": "original",
+          "timestamp": "2026-12-10T12:48:22.000Z",
+          "url": "https://x.com/DaveDooganSNP/status/2131008121141391510",
+          "textSnippet": " It was great to visit Stanley and Southmuir Primary Schools  as part of UK Parliament Week recently.\n\nI spoke to pupils about my role as an MP, what the job involves and answered some fantastic questions along the way! "
+        },
+        {
+          "id": "2131008126900224040",
+          "type": "original",
+          "timestamp": "2026-12-10T12:48:24.000Z",
+          "url": "https://x.com/DaveDooganSNP/status/2131008126900224040",
+          "textSnippet": " A reminder that schools can sign up now to get involved in UK Parliament Week 2027 and help pupils learn more about how Parliament works.\n\n"
+        }
+      ]
+    }
+  }
+}
