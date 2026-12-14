@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-13",
+  "scrapedAt": "2026-12-14T21:47:42.027Z",
+  "range": {
+    "start": "2026-12-13T00:00:00.000Z",
+    "end": "2026-12-14T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 0,
+        "total": 2
+      },
+      "tweets": [
+        {
+          "id": "2132050765720006776",
+          "type": "original",
+          "timestamp": "2026-12-13T09:51:28.000Z",
+          "url": "https://x.com/KemiBadenoch/status/2132050765720006776",
+          "textSnippet": "Parliament must be more than a collection of local champions. The problems facing our country demands MPs who outclass this Labour Parliament in ability and courage. \n\nWe need people prepared to vote to cut welfare even if it means upsetting local benefit claimants and losing"
+        },
+        {
+          "id": "2132050767980667100",
+          "type": "original",
+          "timestamp": "2026-12-13T09:51:29.000Z",
+          "url": "https://x.com/KemiBadenoch/status/2132050767980667100",
+          "textSnippet": ""
+        }
+      ]
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 1,
+        "total": 3
+      },
+      "tweets": [
+        {
+          "id": "2132071779178786919",
+          "type": "reply",
+          "timestamp": "2026-12-13T11:14:58.000Z",
+          "url": "https://x.com/ZackPolanski/status/2132071779178786919",
+          "textSnippet": "Congratulations Maryam! "
+        },
+        {
+          "id": "2132225473270657459",
+          "type": "original",
+          "timestamp": "2026-12-13T21:25:42.000Z",
+          "url": "https://x.com/ZackPolanski/status/2132225473270657459",
+          "textSnippet": "If the BBC wants to regain the confidence of the public to justify asking for more funding, they are going to need to do much better than this type of genocide washing."
+        },
+        {
+          "id": "2132225475388768595",
+          "type": "original",
+          "timestamp": "2026-12-13T21:25:42.000Z",
+          "url": "https://x.com/ZackPolanski/status/2132225475388768595",
+          "textSnippet": "It's almost like what is *actually* controversial is that the Israeli forces kill Palestinians with impunity day after day.\n\nCompare and contrast:"
+        }
+      ]
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    }
+  }
+}
