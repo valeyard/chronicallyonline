@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-18",
+  "scrapedAt": "2026-12-19T10:23:56.610Z",
+  "range": {
+    "start": "2026-12-18T00:00:00.000Z",
+    "end": "2026-12-19T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 0,
+        "total": 2
+      },
+      "tweets": [
+        {
+          "id": "2133972727505825879",
+          "type": "original",
+          "timestamp": "2026-12-18T17:08:40.000Z",
+          "url": "https://x.com/KemiBadenoch/status/2133972727505825879",
+          "textSnippet": "Burnham’s 10 year plan was a massive disappointment. \n\nHis only vision for the country is for more politicians, paid for by you, and to give govt the power to confiscate your home. \n\nHe has no plan for growth, in fact he can’t even spell it. It’s just 10 years of tax rises."
+        },
+        {
+          "id": "2133972730458550404",
+          "type": "original",
+          "timestamp": "2026-12-18T17:08:40.000Z",
+          "url": "https://x.com/KemiBadenoch/status/2133972730458550404",
+          "textSnippet": ""
+        }
+      ]
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    }
+  }
+}
