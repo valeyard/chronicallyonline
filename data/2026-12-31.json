@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-31",
+  "scrapedAt": "2027-01-01T13:17:51.671Z",
+  "range": {
+    "start": "2026-12-31T00:00:00.000Z",
+    "end": "2027-01-01T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 9,
+        "retweet": 0,
+        "reply": 0,
+        "total": 9
+      },
+      "tweets": [
+        {
+          "id": "2138621214058807326",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:05.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621214058807326",
+          "textSnippet": "Huge congratulations to all the incredible Liberal Democrats recognised in the New Year Honours! From local councils to Parliament and humanitarian work, their decades of service have made a real difference. "
+        },
+        {
+          "id": "2138621214880833656",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:05.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621214880833656",
+          "textSnippet": "Cllr Mark Hunter has given 40+ years to public service as a councillor, Stockport Council Leader & Cheadle MP. He delivered town centre regeneration, a new transport interchange, saved Stockport Library & served as Transport Spokesperson. Congratulations on your CBE, Mark."
+        },
+        {
+          "id": "2138621215803576366",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:06.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621215803576366",
+          "textSnippet": "Laurence Brass has devoted six decades to public service, politics & the judiciary. As Chair of Herts County Council, he led campaigns against antisemitism & violence against women, supported families & co-founded a cancer art therapy trust. Congratulations on your OBE, Laurence."
+        },
+        {
+          "id": "2138621217544212649",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:06.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621217544212649",
+          "textSnippet": "Cllr Doreen Huddart has served Newcastle for almost 25 years alongside a nursing career. She has championed women affected by domestic abuse & homelessness, and provided humanitarian care in Bosnia, Kosovo, Albania & Ethiopia. Congratulations on your MBE, Doreen."
+        },
+        {
+          "id": "2138621218429317424",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:06.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621218429317424",
+          "textSnippet": "Dr Bablin Molik made history as Cardiff's first Muslim Lord Mayor & first woman of colour in the role. As a councillor & Sight Cymru CEO, she has improved local transport, tackled loneliness & raised thousands for blind people across Wales. Congratulations on your MBE, Bablin."
+        },
+        {
+          "id": "2138621219293307344",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:06.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621219293307344",
+          "textSnippet": "Martin Kyrle has been at the heart of Hampshire politics for 60+ years, from Southampton in the 1950s to serving as an Eastleigh councillor. His lifelong devotion to charity, education & local government has been rightly recognised. Congratulations on your MBE, Martin."
+        },
+        {
+          "id": "2138621220232839510",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:07.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621220232839510",
+          "textSnippet": "From the council chamber to the football club, Malcolm Macdonald has spent decades serving the Isle of Lewis as councillor for Steòrnabhagh a Tuath, co-author of The Darkest Dawn, Stornoway Historical Society Chair & Boys' Brigade officer. Congratulations on your MBE, Malcolm."
+        },
+        {
+          "id": "2138621221096861928",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:07.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621221096861928",
+          "textSnippet": "For 26 years, John Batchelor has been a dedicated councillor for Linton, setting up Linton Action for Youth & leading on housing at South Cambs District Council. In 1974, he & his wife Julie were the first to kayak the entire Congo River! Congratulations on your BEM, John."
+        },
+        {
+          "id": "2138621222011154478",
+          "type": "original",
+          "timestamp": "2026-12-31T13:00:07.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2138621222011154478",
+          "textSnippet": "Catherine Lomax has given years of dedicated service to Northamptonshire as a long-serving Lib Dem councillor for Barby and Kilsby on Daventry District Council, and now as Honorary President of her local party. Congratulations on your BEM, Catherine."
+        }
+      ]
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    }
+  }
+}
