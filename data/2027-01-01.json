@@ -1,0 +1,103 @@
+{
+  "date": "2027-01-01",
+  "scrapedAt": "2027-01-02T11:50:28.693Z",
+  "range": {
+    "start": "2027-01-01T00:00:00.000Z",
+    "end": "2027-01-02T00:00:00.000Z"
+  },
+  "politicians": {
+    "andy-burnham": {
+      "handle": "andyburnham",
+      "name": "Andy Burnham",
+      "party": "Labour",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "kemi-badenoch": {
+      "handle": "KemiBadenoch",
+      "name": "Kemi Badenoch",
+      "party": "Conservative",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "ed-davey": {
+      "handle": "EdwardJDavey",
+      "name": "Ed Davey",
+      "party": "Liberal Democrats",
+      "status": "ok",
+      "counts": {
+        "original": 2,
+        "retweet": 0,
+        "reply": 0,
+        "total": 2
+      },
+      "tweets": [
+        {
+          "id": "2139077359344951502",
+          "type": "original",
+          "timestamp": "2027-01-01T19:12:39.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2139077359344951502",
+          "textSnippet": "The sudden tragic passing of Giles Wilkes is a huge loss to so many of us. \n\nA lovely man with a sharp intellect and strong liberal values. He contributed so much from behind the scenes - to public service and the Lib Dems - especially on the economy and during the Coalition."
+        },
+        {
+          "id": "2139077360976900157",
+          "type": "original",
+          "timestamp": "2027-01-01T19:12:39.000Z",
+          "url": "https://x.com/EdwardJDavey/status/2139077360976900157",
+          "textSnippet": "He will be sorely missed by his many friends from across the political spectrum and my thoughts and prayers are with his wife Caroline, his children and his whole family."
+        }
+      ]
+    },
+    "nigel-farage": {
+      "handle": "Nigel_Farage",
+      "name": "Nigel Farage",
+      "party": "Reform UK",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "zack-polanski": {
+      "handle": "ZackPolanski",
+      "name": "Zack Polanski",
+      "party": "Green",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    },
+    "dave-doogan": {
+      "handle": "DaveDooganSNP",
+      "name": "Dave Doogan",
+      "party": "SNP",
+      "status": "ok",
+      "counts": {
+        "original": 0,
+        "retweet": 0,
+        "reply": 0,
+        "total": 0
+      },
+      "tweets": []
+    }
+  }
+}
